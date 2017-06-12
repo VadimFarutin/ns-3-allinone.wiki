@@ -17,25 +17,26 @@
 ### 7. Интерфейс визуализатора
 В онлайн режиме симуляция проходит менее гладко из-за обращения к симулятору, оптимальную скорость для каждого сценария по-прежнему можно подобрать с помощью ползунка скорости. (Особенно долго может занять обращение к симулятору в начале.) В online режиме отключена кнопка, делающая один шаг симуляции. Изменение позиции вершины происходит в том же месте, новые кнопки, добавляющие события online, расположены под всеми характеристиками вершины в контекстном меню.
 ### 8. Установка
+
 *
-* cd ns-3-dev
+* `cd ns-3-dev`
 * убедитесь, что директория scratch пуста
-* ./waf configure --enable-modules=core,network,mobility,internet
-* ./waf build
-* sudo ./waf install
+* `./waf configure --enable-modules=core,network,mobility,internet`
+* `./waf build`
+* `sudo ./waf install`
 *
-* cd ../netanim
-* make clean
-* qmake netanim-lib.pro
-* make
-* sudo make install
-* sudo ldconfig -n /usr/local/lib
-* qmake NetAnim.pro
-* make
+* `cd ../netanim`
+* `make clean`
+* `qmake netanim-lib.pro`
+* `make`
+* `sudo make install`
+* `sudo ldconfig -n /usr/local/lib`
+* `qmake NetAnim.pro`
+* `make`
 *
-* cd ../ns-3-dev
-* ./waf configure
-* ./waf build
+* `cd ../ns-3-dev`
+* `./waf configure`
+* `./waf build`
 *
 
 `NetAnim` собирается в библиотеку, чтобы его заголовочные файлы можно было подключать в коде ns3.
